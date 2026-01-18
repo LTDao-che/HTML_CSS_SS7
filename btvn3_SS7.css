@@ -1,0 +1,27 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.service-card{
+    border: 1px solid #000000;
+    width: 402px;
+    
+}
+.service-card h2, .service-card p, .service-card h1{
+    padding-bottom: 10px;
+    padding-left:  20px;
+}
+.service-card img{
+    width: 400px;
+}
+h2{
+    color: orangered;
+}
+h1+h2{
+    color: lime;
+}
+p{
+    color: #000000;
+    opacity: 0.7;
+}

@@ -1,0 +1,24 @@
+.service-card {
+    text-align: center;
+    width: 300px;
+    border: 2px solid #1eff29;
+    border-radius: 10px;
+    /*box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);  Thêm bóng đổ */
+    /*display: flex; Kích hoạt Flexbox */
+    /*flex-direction: column; Sắp xếp theo cột */
+    /* align-items: center;Căn giữa theo chiều ngang */
+    /*justify-content: center; Căn giữa theo chiều dọc */
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+h1{
+    color: #000000;
+    font-size: 28px;
+    margin-bottom: 0%;
+}
+p{
+    color: #000000;
+    font-size: 16px;
+    margin-top: 5px;
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">    
+<head>
+    <title>BTVN7</title>
+    <link rel="stylesheet" href="btvn7_SS7.css">
+</head>
+<body>
+    <form action="/submit_form" method="post" class="content">
+    <h1>Biểu Mẫu Feedback Phòng Khám Nha Khoa</h1>
+    
+    <label for="name">Họ và tên</label><br>
+    <input type="text" id="name" name="name" required placeholder="Nhập họ tên"><br><br>
+
+    <label for="Email">Email</label><br>
+    <input type="email" id="Email" name="Email" required placeholder="example@gmail.com"><br><br>
+    
+    <label for="service">Dịch vụ đã sử dụng</label><br>
+    <select name="service" required >
+        <option value="dental-examination">Khám răng tổng quát</option>
+    </select>
+    <br><br>
+    
+    <label for="satisfaction">Mức độ hài lòng</label><br>
+    <select name="satisfaction" required>
+        <option value="very-pleased">Rất hài lòng</option>
+    </select>
+    <br><br>
+
+    <label for="Feedback">Nội dung phản hồi</label><br>
+    <textarea id="Feedback" name="Feedback" placeholder="Hãy cho chúng tôi biết cảm nhận của bạn..." required></textarea>
+    <br><br>
+    <div class="submit">
+    <input type="submit" value="Gửi feedback">
+    </div>
+    </form>
+</body>
+</html>

@@ -1,0 +1,76 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background-color: #eaeaea;
+}
+.center{
+    text-align: center;
+    
+    
+}
+.progress{
+    position: relative;
+    text-align: left;
+    display: inline-block;
+    background-color: white;
+    border-radius: 16px;
+    padding: 30px;
+    width: 520px;
+    margin: 20px;
+    
+}
+.name{
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+    background-color: aqua;
+    padding: 15px 60px;
+}
+.update{
+    padding: 7px 11px;
+    position: absolute;
+    display: inline-block;
+    background-color: #ffc27895;
+    color: #c88e38;
+    border-radius: 30px;
+    top: 20px;
+    right: 12px;
+    font-weight: bold;
+    text-align: center;
+}
+.progress h2{
+    padding-bottom: 25px;
+}
+.information p{
+    padding-bottom: 11px;
+    color: #383737;
+}
+.time p{
+    color: #7d7c7c;
+}
+span{
+    color: black;
+    font-weight: bold;
+}
+
+.progress-bar h3{
+    font-weight: 600;
+}
+.progress-bar{
+    padding: 10px 0px;
+}
+.progress .bar{
+    overflow: hidden;
+    height: 10px;
+    background-color: #e5e5e5;
+    border-radius: 10px;
+    width: 100%;
+}
+.progress .percent{
+    height: 100%;
+    background-color: lime;
+    width: 60%;
+}
